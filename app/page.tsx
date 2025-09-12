@@ -2,7 +2,7 @@ export default function Main() {
   return (
     <main
       className="flex min-h-screen flex-col items-center justify-between p-24 
-                 bg-[url('/costa.png')] bg-cover bg-center"
+                 bg-[url('/costa2.png')] bg-cover bg-center"
     >
       <iframe
         src="https://scoreleader.com/u/FY5K98Y"
